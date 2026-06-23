@@ -1,0 +1,22 @@
+[2026-06-19 22:01:53.020586] User: hi
+[2026-06-19 22:01:53.020586] Bot: Hello! How can I assist you today?
+
+[2026-06-19 22:02:01.270831] User: what is python
+[2026-06-19 22:02:01.270831] Bot: Python is a high-level, interpreted programming language.
+
+[2026-06-23 20:34:59.196130] User: hello
+[2026-06-23 20:34:59.196130] Bot: Hello! How can I assist you today?
+
+[2026-06-23 20:35:09.547379] User: what's up
+[2026-06-23 20:35:09.547379] Bot: Sorry, I don't understand that. Type 'help' for assistance.
+
+[2026-06-23 20:35:15.321155] User: help
+[2026-06-23 20:35:15.321155] Bot: I can:
+- Respond to greetings
+- Answer small talk questions
+- Provide information about Python, AI, ML, and Chatbots
+- Type 'exit' to quit
+
+[2026-06-23 20:35:25.068538] User: what is ai
+[2026-06-23 20:35:25.068538] Bot: Artificial Intelligence enables machines to simulate human intelligence.
+
